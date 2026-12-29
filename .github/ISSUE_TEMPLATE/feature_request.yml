@@ -1,0 +1,71 @@
+name: Feature request
+description: Suggest an improvement for PingScope
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature. Describe the problem and the change you want.
+  - type: input
+    id: version
+    attributes:
+      label: PingScope version
+      description: Shown in the About dialog, if you are using a released build.
+      placeholder: "1.0.0"
+    validations:
+      required: false
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11 (64-bit)
+        - Windows 10 (64-bit)
+        - Other (please describe in Additional context)
+        - Not applicable
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Multi-Ping
+        - Ping
+        - Traceroute
+        - DNS Lookup
+        - DNS Compare
+        - Port Check
+        - Network Info
+        - Packaging / install
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or hard to do today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What should PingScope do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Mockups, sample host lists, or related tools.
+    validations:
+      required: false
