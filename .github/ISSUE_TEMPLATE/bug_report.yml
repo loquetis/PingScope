@@ -1,0 +1,83 @@
+name: Bug report
+description: Report a problem with PingScope
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please fill in as much detail as you can.
+        For security problems, do not open a public issue. Follow the security policy instead.
+  - type: input
+    id: version
+    attributes:
+      label: PingScope version
+      description: Shown in the About dialog.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      description: PingScope is a Windows desktop app.
+      options:
+        - Windows 11 (64-bit)
+        - Windows 10 (64-bit)
+        - Other (please describe in Additional context)
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Multi-Ping
+        - Ping
+        - Traceroute
+        - DNS Lookup
+        - DNS Compare
+        - Port Check
+        - Network Info
+        - Demo mode
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, in order?
+      placeholder: |
+        1. Open PingScope
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and screenshots
+      description: Paste error text, exported CSV snippets, or screenshots. Remove private host names or addresses if needed.
+      render: shell
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Network conditions, whether ICMP is blocked, Administrator vs normal process, or anything else that helps.
+    validations:
+      required: false

@@ -62,3 +62,7 @@ Host lists save as JSON. The About dialog shows the version.
 ## Notes
 
 ICMP ping and traceroute use the Windows ping API. A firewall or a network that blocks ICMP will show timeouts. Don't Fragment applies to IPv4. The public-IP button is the only feature that contacts an outside web service, and only when you click it. Flushing the DNS cache does not change adapter DNS settings.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and submit pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
