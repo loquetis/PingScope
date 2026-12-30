@@ -66,3 +66,7 @@ ICMP ping and traceroute use the Windows ping API. A firewall or a network that 
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and submit pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
